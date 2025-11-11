@@ -1,16 +1,16 @@
 
 public class Array {
-	private static int [] B ;
+	private static int [] A ;
 	public Array() {
-		B = new int [100];
+		A = new int [100];
 	}
 	public void setArray(int[]v) {
-		B=v;
+		A=v;
 	}
-	public int OCCUR(int key) {
+	public int OCCUR(int k) {
 		int count =0;
-		for(int i=0;i<B.length-1;i++)
-			if(B[i]== key) count++;
+		for(int i=0;i<A.length-1;i++)
+			if(A[i]== k) count++;
 		return count;
 	}
 
